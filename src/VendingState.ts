@@ -1,0 +1,5 @@
+export enum VendingState {
+    IDLE='IDLE',
+    HAS_COINS='HAS_COINS',
+    PRODUCT_SELECTED_STATE='PRODUCT_SELECTED_STATE'
+}
